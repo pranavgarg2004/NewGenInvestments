@@ -18,11 +18,12 @@ const Header = () => {
         <div className="flex items-center justify-between h-16 sm:h-20 lg:h-24">
           {/* Logo */}
           <div className="flex items-center flex-shrink-0">
-            <img 
-              src="/lovable-uploads/e29c4e70-b189-48d6-8622-9bc417cd3f5f.png" 
-              alt="New Gen Investments" 
-              className="h-20 w-20 sm:h-22 sm:w-22 lg:h-24 lg:w-24 animate-grow-tree"
-            />
+        <img
+  src="/lovable-uploads/e29c4e70-b189-48d6-8622-9bc417cd3f5f.png"
+  alt="New Gen Investments"
+  className="h-12 w-12 sm:h-16 sm:w-16 md:h-20 md:w-20 lg:h-24 lg:w-24 animate-grow-tree"
+/>
+
             <div className="ml-2 sm:ml-4">
               <h1 className="text-lg sm:text-xl lg:text-2xl xl:text-3xl font-heading font-bold text-foreground leading-tight">
                 New Gen Investments
