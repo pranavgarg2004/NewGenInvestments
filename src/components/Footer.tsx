@@ -32,7 +32,7 @@ const Footer = () => {
             <p className="text-sm text-off-white/70">
               <strong>AMFI Registered Mutual Fund Distributor</strong>
               <br />
-              ARN: 280099
+              
             </p>
           </div>
 

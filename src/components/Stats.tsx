@@ -23,7 +23,7 @@ const Stats = () => {
     {
       icon: Award,
       number: "AMFI Registered",
-      label: "ARN: 280099",
+      
       description: "Regulated and compliant"
     },
   ];

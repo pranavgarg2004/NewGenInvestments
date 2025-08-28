@@ -45,13 +45,14 @@ const About = () => {
         <div className="py-16 lg:py-20 bg-primary rounded-3xl my-16">
           <div className="max-w-4xl mx-auto text-center px-6 lg:px-8">
             <h2 className="text-3xl lg:text-4xl font-heading font-bold text-primary-foreground mb-8">
-              Our Story: A Foundation of Trust and Growth
+              Our Story <br />
+               A Foundation of Trust and Growth
             </h2>
             <p className="text-lg lg:text-xl text-primary-foreground/90 leading-relaxed">
-              New Gen Investments started with a simple vision: to help every individual make smart financial decisions. 
+              New Gen Investments started with a simple vision to help every individual make smart financial decisions. 
               We observed that many people are hesitant to step into the world of mutual funds or don't receive proper guidance. 
-              Our aim is to fill this gap and provide you with a platform where you can invest with expert advice, at no extra cost. 
-              In the last 5 years, we have helped over 500 clients achieve their financial goals, and managed ₹1000+ Lakh in AUM. 
+              Our aim is to fill this gap and provide you with a platform where you can invest with expert guidance, at no extra cost. 
+              In the last 5 years, we have helped over 500 clients achieve their financial goals, and managed ₹1000+ Lakh AUM. 
               This journey is a symbol of your trust and our dedication.
             </p>
           </div>
@@ -135,7 +136,7 @@ const About = () => {
             
             <div className="space-y-6 text-lg text-muted-foreground leading-relaxed">
               <p>
-                <strong className="text-foreground">New Gen Investments is an AMFI Registered Mutual Fund Distributor (ARN: 280099)</strong>, 
+                <strong className="text-foreground">New Gen Investments is an AMFI Registered Mutual Fund Distributor </strong>, 
                 assuring you of safe and regulated investments.
               </p>
               <p>

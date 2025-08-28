@@ -104,7 +104,7 @@ const Contact = () => {
         {/* Additional Trust Elements */}
         <div className="mt-12 text-center">
           <p className="text-sm text-muted-foreground mb-4">
-            <strong>AMFI Registered Mutual Fund Distributor</strong> | ARN: 280099
+            <strong>AMFI Registered Mutual Fund Distributor</strong> 
           </p>
           <p className="text-xs text-muted-foreground">
             New Gen Investments is committed to providing transparent, regulated, and client-centric financial services.
